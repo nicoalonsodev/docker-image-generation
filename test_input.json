@@ -1,0 +1,11 @@
+{
+  "input": {
+    "prompt": "A futuristic city at sunset, ultra detailed, cinematic lighting, 4K",
+    "negative_prompt": "blurry, low quality, distorted, watermark",
+    "width": 1024,
+    "height": 1024,
+    "num_inference_steps": 4,
+    "guidance_scale": 5.0,
+    "seed": 42
+  }
+}
